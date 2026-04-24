@@ -1,4 +1,4 @@
-# ⚡ CréditoAutônomo — Plataforma de Crédito com Score Alternativo
+# ⚡ Aura-Finance — Plataforma de Crédito com Score Alternativo
 
 > Hackathon Semana Ubíqua — Open Finance  
 > Crédito justo e rápido para trabalhadores autônomos, usando dados alternativos de comportamento financeiro.
